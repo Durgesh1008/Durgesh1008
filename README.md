@@ -63,4 +63,4 @@ Software Engineer passionate about building scalable distributed systems, AI-pow
 
 ### 📫 Connect With Me
 - 💼 **LinkedIn:** [linkedin](https://www.linkedin.com/in/durgesh-chaudhary-740971227/)
-- 🧩 **LeetCode:** [leetcode]([https://leetcode.com/u/your-leetcode-username/](https://leetcode.com/u/durgesh7656/)) 
+- 🧩 **LeetCode:** [leetcode](https://leetcode.com/u/durgesh7656/)
